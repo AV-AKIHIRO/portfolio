@@ -1,7 +1,7 @@
 export const config = {
   name: "Areen Vaghasiya",
   initials: "AV",
-  tagline: "I bridge the gap between systems engineering and machine learning.",
+  tagline: "Computer science is no more about computers than astronomy is about telescopes. — Edsger W. Dijkstra",
   descriptor: "Dual Degree CS Student @ IIIT Bangalore · Systems & ML · Open to SDE/ML roles",
   currentlyBuilding: "StyleSeek: Visual Fashion Search Engine",
   email: "areen.vaghasiya@iiitb.ac.in",
@@ -19,10 +19,10 @@ export const config = {
       "I focus on writing clean, efficient, and thoroughly tested code, utilizing languages like C/C++, Python, and Java. When I'm not coding, you can find me organizing campus events or playing volleyball.",
     ],
     quickFacts: [
-      { icon: "MapPin",        text: "Bangalore, Karnataka" },
+      { icon: "MapPin", text: "Bangalore, Karnataka" },
       { icon: "GraduationCap", text: "IIIT Bangalore — Dual Degree CS, Graduating May 2027" },
-      { icon: "Briefcase",     text: "Open to: SDE / Backend / ML roles" },
-      { icon: "Zap",           text: "Currently: Engineering multimodal search systems" },
+      { icon: "Briefcase", text: "Open to: SDE / Backend / ML roles" },
+      { icon: "Zap", text: "Currently: Engineering multimodal search systems" },
     ],
   },
   seo: {
